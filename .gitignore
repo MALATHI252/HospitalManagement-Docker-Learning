@@ -1,0 +1,10 @@
+myvirtualenv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.vscode/
+staticfiles/
+media/
